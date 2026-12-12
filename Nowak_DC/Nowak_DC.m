@@ -1,4 +1,4 @@
-classdef NAZWISKO_DC < matlab.apps.AppBase
+classdef Nowak_DC < matlab.apps.AppBase
 
     % Properties that correspond to app components
     properties (Access = public)
@@ -465,7 +465,7 @@ classdef NAZWISKO_DC < matlab.apps.AppBase
     methods (Access = public)
 
         % Construct app
-        function app = NAZWISKO_DC
+        function app = Nowak_DC
 
             % Create UIFigure and components
             createComponents(app)

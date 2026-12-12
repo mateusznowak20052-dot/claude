@@ -1,17 +1,17 @@
-# NAZWISKO_DC – charakterystyki obwodu DC (App Designer)
+# Nowak_DC – charakterystyki obwodu DC (App Designer)
 
 Pliki:
-- `NAZWISKO_DC.m` – pełny kod aplikacji w formacie, który generuje App Designer (ten sam układ co `program1.mlapp`). Można go uruchomić od razu: `NAZWISKO_DC` w Command Window (plik `schemat.png` musi leżeć w tym samym folderze).
+- `Nowak_DC.m` – pełny kod aplikacji w formacie, który generuje App Designer (ten sam układ co `program1.mlapp`). Można go uruchomić od razu: `Nowak_DC` w Command Window (plik `schemat.png` musi leżeć w tym samym folderze).
 - `schemat.png` – schemat obwodu do komponentu Image (tak jak `zadanie1.jpg` w przykładzie).
 
-Pliku `.mlapp` nie dało się wygenerować bez MATLAB-a (zawiera binarny model komponentów `appModel.mat`). Odtwarzasz go w App Designerze według tabeli poniżej i zapisujesz jako **NAZWISKO_DC.mlapp** (w miejsce NAZWISKO wpisz swoje nazwisko, App Designer sam zmieni nazwę klasy).
+Pliku `.mlapp` nie dało się wygenerować bez MATLAB-a (zawiera binarny model komponentów `appModel.mat`). Odtwarzasz go w App Designerze według tabeli poniżej i zapisujesz jako **Nowak_DC.mlapp**.
 
 ## Odtworzenie w App Designerze
 
 1. `appdesigner` → **Blank App**. W Component Browser zaznacz `app.UIFigure`: Position `[100 100 1200 740]`, Name `Charakterystyki obwodu DC`.
 2. Przeciągnij komponenty z tabeli. Nazwę zmieniasz w Component Browser (dwuklik), właściwości w Inspectorze. Pole numeryczne z etykietą (Edit Field (Numeric)) tworzy od razu parę `...EditFieldLabel` + `...EditField`; suwak tworzy parę `...SliderLabel` + `...Slider`.
 3. Dodaj callbacki (prawy klik na komponencie → Callbacks), funkcję prywatną (Code View → Function → Private Function) i wklej kod z sekcji niżej.
-4. Skopiuj `schemat.png` do folderu aplikacji i zapisz jako `NAZWISKO_DC.mlapp`.
+4. Skopiuj `schemat.png` do folderu aplikacji i zapisz jako `Nowak_DC.mlapp`.
 
 ## Lista komponentów
 
